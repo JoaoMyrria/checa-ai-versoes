@@ -4,6 +4,10 @@
     "alternativa_de": "GH39-02134B"
   },
   {
+    "peca": "GH82-21680A",
+    "alternativa_de": "GH82-21669A"
+  },
+  {
     "peca": "GH82-31441E",
     "alternativa_de": "GH82-22134E"
   },
@@ -14,6 +18,14 @@
   {
     "peca": "GH82-25754A",
     "alternativa_de": "GH82-25524A"
+  },
+  {
+    "peca": "GH82-26047A",
+    "alternativa_de": "GH82-25944A"
+  },
+  {
+    "peca": "GH82-26420A",
+    "alternativa_de": "GH82-26414A"
   },
   {
     "peca": "GH82-26420B",
@@ -46,6 +58,10 @@
   {
     "peca": "GH81-24723A",
     "alternativa_de": "GH82-30559A"
+  },
+  {
+    "peca": "GH82-35877A",
+    "alternativa_de": "GH82-31204A"
   },
   {
     "peca": "GH82-33783A",
@@ -106,6 +122,10 @@
   {
     "peca": "GH96-09347A",
     "alternativa_de": "GH96-08860A"
+  },
+  {
+    "peca": "GH96-13940A",
+    "alternativa_de": "GH96-13940B"
   },
   {
     "peca": "GH82-33783A",
