@@ -138,5 +138,13 @@
   {
     "peca": "GH82-33783A",
     "alternativa_de": "GH96-15524A"
+  },
+  {
+    "peca": "GH96-21463A",
+    "alternativa_de": "GH96-18611A"
+  },
+  {
+    "peca": "GH96-21463B",
+    "alternativa_de": "GH96-18611B"
   }
 ]
